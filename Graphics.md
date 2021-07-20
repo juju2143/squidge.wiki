@@ -23,20 +23,50 @@ gfx.initialize();
 ```
 
 ## addEventListener(event, callback)
+
+Registers _callback_ when _event_ fires.
+
+```js
+function onquit(e)
+{
+    console.log("Bye!")
+}
+gfx.addEventListener("quit", onquit);
+```
+
 ## on(event, callback)
 
+Alias for `addEventListener`.
+
 ## removeEventListener(event)
+
+Removes the callback for _event_.
+
 ## off(event)
+
+Alias for `removeEventListener`.
 
 ## delay(ms)
 
+Blocks for _ms_ milliseconds.
+
 ## quit()
+
+Quits the video subsystem and closes the window.
+
+Note: It's usually called by the garbage collector when the script quits so you don't have to call it explicitely.
 
 ## pollEvent()
 
+Polls for pending events and fires any corresponding callback registered with `addEventListener` if there's any.
+
 ## waitEvent(_[timeout]_)
 
+Blocks for pending events and fires any corresponding callback registered with `addEventListener` if there's any.
+
 ## update()
+
+Updates the window.
 
 ## rgb(r, g, b, _[a]_)
 
@@ -46,9 +76,15 @@ gfx.initialize();
 
 ## width
 
+Gets or sets window width.
+
 ## height
 
+Gets or sets window height.
+
 ## title
+
+Gets or sets window title.
 
 # Events
 
