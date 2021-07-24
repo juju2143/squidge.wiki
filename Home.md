@@ -5,7 +5,8 @@ Welcome to the documentation.
 ## Todo
 
 - Make functions for audio, video, sprites, tilemaps, network, etc.
-- Fork the interpreter and compiler and statically compile the squidge libraries in to make them available by default (especially as the Windows version has no shared lib support)
+- Better demo.js
+- HTML5 canvas compat library
 
 ## API
 
